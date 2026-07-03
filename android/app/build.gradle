@@ -1,0 +1,20 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.siliu.voice"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.siliu.voice"
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName "0.1.0"
+    }
+}
+
+dependencies {
+    implementation "androidx.webkit:webkit:1.13.0"
+}

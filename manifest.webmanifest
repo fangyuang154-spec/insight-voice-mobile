@@ -1,0 +1,17 @@
+{
+  "name": "思流 - 语音灵感记录",
+  "short_name": "思流",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f4ee",
+  "theme_color": "#f6f4ee",
+  "description": "语音记录想法，整理成文档、摘要和发散问题。",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

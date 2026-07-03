@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="思流">
+  <rect width="256" height="256" rx="52" fill="#fffdf8"/>
+  <path d="M56 166c36 18 54-24 78-9 22 14 33 28 66 10" fill="none" stroke="#087f7a" stroke-width="18" stroke-linecap="round"/>
+  <path d="M69 105c24-38 80-45 115-12 19 18 26 44 17 68" fill="none" stroke="#dd6047" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="126" cy="126" r="28" fill="#087f7a"/>
+  <path d="M126 79v95" stroke="#fffdf8" stroke-width="14" stroke-linecap="round"/>
+  <path d="M102 126h48" stroke="#fffdf8" stroke-width="14" stroke-linecap="round"/>
+  <path d="M190 64l7 19 20 7-20 7-7 20-7-20-19-7 19-7 7-19z" fill="#b07a16"/>
+</svg>

@@ -1,0 +1,12 @@
+.android-sdk/
+.gradle-local/
+.toolcache/
+android/.gradle/
+android/app/build/
+node_modules/
+dist/
+build/
+*.log
+.env
+.env.*
+local.properties
